@@ -3,114 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="refresh" content="0; url=pages/admin.html">
 <title>Admin - Hunar Hub</title>
-<link rel="stylesheet" href="css/style.css?v=3">
-<style>
-#dashboard { display: none; }
-</style>
+<link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 
-<aside class="sidebar">
-  <a class="logo-block" href="index.html">
-    <span class="logo-mark">H</span>
-    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
-  </a>
-  <nav>
-    <p class="menu-label">Main Menu</p>
-    <div class="side-menu">
-      <a class="menu-item" href="index.html"><span class="nav-num">01</span> Home</a>
-      <a class="menu-item" href="pages/courses.html"><span class="nav-num">02</span> Courses</a>
-      <a class="menu-item" href="pages/register.html"><span class="nav-num">03</span> Register</a>
-      <a class="menu-item" href="pages/mentors.html"><span class="nav-num">04</span> Mentors</a>
-      <a class="menu-item active" href="admin.html"><span class="nav-num">05</span> Admin</a>
-    </div>
-  </nav>
-  <div class="side-box">
-    <strong>Admin area</strong>
-    <p>View students, courses and recent registrations.</p>
-    <a href="index.html">Back to home &#8594;</a>
-  </div>
-</aside>
-
-<main class="main">
-  <section id="loginSection">
-    <div class="page-head">
-      <div>
-        <h1>Admin Login</h1>
-        <p class="sub">Login to see the dashboard.</p>
-      </div>
-    </div>
-    <form class="panel form-panel" id="loginForm">
-      <label for="username">Username</label>
-      <input type="text" id="username" placeholder="Enter username">
-      <label for="password">Password</label>
-      <input type="password" id="password" placeholder="Enter password">
-      <button type="submit" class="btn">Login</button>
-      <div id="loginResult"></div>
-      <p class="hint">Demo login: admin / admin123</p>
-    </form>
-  </section>
-
-  <section id="dashboard">
-    <div class="page-head">
-      <div>
-        <h1>Admin Dashboard</h1>
-        <p class="sub">Welcome, Admin!</p>
-      </div>
-      <button class="btn btn-light" id="logoutBtn">Logout</button>
-    </div>
-
-    <section class="stats">
-      <div class="stat"><p class="label">Total Students</p><p class="value">120</p><p class="note">Registered learners</p></div>
-      <div class="stat"><p class="label">Courses</p><p class="value">5</p><p class="note">Active courses</p></div>
-      <div class="stat"><p class="label">Mentors</p><p class="value">4</p><p class="note">Guiding students</p></div>
-      <div class="stat"><p class="label">Registrations</p><p class="value">35</p><p class="note">Total sign-ups</p></div>
-    </section>
-
-    <div class="section-head"><h2>Recent Registrations</h2></div>
-    <div class="panel table-wrap">
-      <table>
-        <thead>
-          <tr><th>Name</th><th>Email</th><th>Course</th><th>Status</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Ali Raza</td><td>ali@example.com</td><td>Web Development</td><td><span class="tag">Approved</span></td></tr>
-          <tr><td>Fatima Noor</td><td>fatima@example.com</td><td>Graphic Design</td><td><span class="tag blue">Pending</span></td></tr>
-          <tr><td>Usman Tariq</td><td>usman@example.com</td><td>Digital Marketing</td><td><span class="tag">Approved</span></td></tr>
-          <tr><td>Ayesha Khan</td><td>ayesha@example.com</td><td>E-Commerce</td><td><span class="tag blue">Pending</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <footer class="mini-footer">
-    <span>&copy; 2026 Hunar Hub | ICT Project</span>
-    <span><a href="index.html">Home</a><a href="pages/register.html">Register</a><a href="pages/mentors.html">Mentors</a></span>
-  </footer>
+<main class="panel redirect-box">
+  <h1>Admin page moved</h1>
+  <p>The admin page is now inside the pages folder.</p>
+  <a class="btn" href="pages/admin.html">Go to Admin</a>
 </main>
 
-<script>
-var loginForm = document.getElementById("loginForm");
-loginForm.addEventListener("submit", function (event) {
-  event.preventDefault();
-  var username = document.getElementById("username").value;
-  var password = document.getElementById("password").value;
-  var result = document.getElementById("loginResult");
-  if (username === "admin" && password === "admin123") {
-    document.getElementById("loginSection").style.display = "none";
-    document.getElementById("dashboard").style.display = "block";
-  } else {
-    result.textContent = "Wrong username or password. Try again.";
-    result.className = "message fail";
-  }
-});
-document.getElementById("logoutBtn").addEventListener("click", function () {
-  document.getElementById("dashboard").style.display = "none";
-  document.getElementById("loginSection").style.display = "block";
-  loginForm.reset();
-  document.getElementById("loginResult").textContent = "";
-});
-</script>
 </body>
 </html>
