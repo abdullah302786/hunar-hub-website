@@ -4,53 +4,44 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Admin - Hunar Hub</title>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 <style>
 #dashboard { display: none; }
-.hint { text-align: center; font-weight: 700; }
 </style>
 </head>
 <body>
 
-<!-- Left sidebar -->
 <aside class="sidebar">
   <a class="logo-block" href="index.html">
-    <span class="logo-square">HH</span>
-    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+    <span class="logo-mark">H</span>
+    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
   </a>
-  <nav class="side-menu">
-    <a class="menu-item" href="index.html"><span class="menu-chip">01</span> Home</a>
-    <a class="menu-item" href="pages/courses.html"><span class="menu-chip">02</span> Courses</a>
-    <a class="menu-item" href="pages/register.html"><span class="menu-chip">03</span> Register</a>
-    <a class="menu-item" href="pages/mentors.html"><span class="menu-chip">04</span> Mentors</a>
-    <a class="menu-item active" href="admin.html"><span class="menu-chip">05</span> Admin</a>
+  <nav>
+    <p class="menu-label">Main Menu</p>
+    <div class="side-menu">
+      <a class="menu-item" href="index.html"><span class="nav-num">01</span> Home</a>
+      <a class="menu-item" href="pages/courses.html"><span class="nav-num">02</span> Courses</a>
+      <a class="menu-item" href="pages/register.html"><span class="nav-num">03</span> Register</a>
+      <a class="menu-item" href="pages/mentors.html"><span class="nav-num">04</span> Mentors</a>
+      <a class="menu-item active" href="admin.html"><span class="nav-num">05</span> Admin</a>
+    </div>
   </nav>
-  <div class="side-note">
-    <strong>ICT Project</strong>
-    <p>Learn Skills, Build Your Future</p>
+  <div class="side-box">
+    <strong>Admin area</strong>
+    <p>View students, courses and recent registrations.</p>
+    <a href="index.html">Back to home &#8594;</a>
   </div>
 </aside>
 
 <main class="main">
   <section id="loginSection">
-    <div class="top-row">
+    <div class="page-head">
       <div>
-        <span class="sticker">Admin Area</span>
         <h1>Admin Login</h1>
         <p class="sub">Login to see the dashboard.</p>
       </div>
-      <form class="search-bar" onsubmit="return false;">
-        <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
-        <button type="submit">Go</button>
-      </form>
     </div>
-    <div class="chips">
-      <a class="chip on" href="admin.html">Admin</a>
-      <a class="chip yellow" href="pages/register.html">Registrations</a>
-      <a class="chip mint" href="pages/courses.html">Courses</a>
-      <a class="chip coral" href="pages/mentors.html">Mentors</a>
-    </div>
-    <form class="form-panel" id="loginForm">
+    <form class="panel form-panel" id="loginForm">
       <label for="username">Username</label>
       <input type="text" id="username" placeholder="Enter username">
       <label for="password">Password</label>
@@ -62,42 +53,35 @@
   </section>
 
   <section id="dashboard">
-    <div class="top-row">
+    <div class="page-head">
       <div>
-        <span class="sticker mint">Dashboard</span>
         <h1>Admin Dashboard</h1>
         <p class="sub">Welcome, Admin!</p>
       </div>
+      <button class="btn btn-light" id="logoutBtn">Logout</button>
     </div>
 
-    <!-- Stats as bento tiles -->
-    <section class="bento">
-      <div class="tile tile-wide yellow"><span class="big">120</span>Total Students</div>
-      <div class="tile blue"><span class="big">5</span>Courses</div>
-      <div class="tile mint"><span class="big">4</span>Mentors</div>
-      <div class="tile tile-wide coral"><span class="big">35</span>Registrations</div>
-      <div class="tile black"><span class="tag">Hunar Hub</span><h3>Admin</h3><p>Dashboard</p></div>
-      <div class="tile"><span class="tag">Status</span><h3>Open</h3><p>Registrations</p></div>
+    <section class="stats">
+      <div class="stat"><p class="label">Total Students</p><p class="value">120</p><p class="note">Registered learners</p></div>
+      <div class="stat"><p class="label">Courses</p><p class="value">5</p><p class="note">Active courses</p></div>
+      <div class="stat"><p class="label">Mentors</p><p class="value">4</p><p class="note">Guiding students</p></div>
+      <div class="stat"><p class="label">Registrations</p><p class="value">35</p><p class="note">Total sign-ups</p></div>
     </section>
 
-    <div class="section-head">
-      <span class="sticker blue">Latest</span>
-      <h2>Recent Registrations</h2>
-    </div>
-    <div class="table-wrap">
+    <div class="section-head"><h2>Recent Registrations</h2></div>
+    <div class="panel table-wrap">
       <table>
         <thead>
           <tr><th>Name</th><th>Email</th><th>Course</th><th>Status</th></tr>
         </thead>
         <tbody>
-          <tr><td>Ali Raza</td><td>ali@example.com</td><td>Web Development</td><td>Approved</td></tr>
-          <tr><td>Fatima Noor</td><td>fatima@example.com</td><td>Graphic Design</td><td>Pending</td></tr>
-          <tr><td>Usman Tariq</td><td>usman@example.com</td><td>Digital Marketing</td><td>Approved</td></tr>
-          <tr><td>Ayesha Khan</td><td>ayesha@example.com</td><td>E-Commerce</td><td>Pending</td></tr>
+          <tr><td>Ali Raza</td><td>ali@example.com</td><td>Web Development</td><td><span class="tag">Approved</span></td></tr>
+          <tr><td>Fatima Noor</td><td>fatima@example.com</td><td>Graphic Design</td><td><span class="tag blue">Pending</span></td></tr>
+          <tr><td>Usman Tariq</td><td>usman@example.com</td><td>Digital Marketing</td><td><span class="tag">Approved</span></td></tr>
+          <tr><td>Ayesha Khan</td><td>ayesha@example.com</td><td>E-Commerce</td><td><span class="tag blue">Pending</span></td></tr>
         </tbody>
       </table>
     </div>
-    <button class="btn" id="logoutBtn">Logout</button>
   </section>
 
   <footer class="mini-footer">

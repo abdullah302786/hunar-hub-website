@@ -4,51 +4,42 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Register - Hunar Hub</title>
-<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/style.css?v=3">
 </head>
 <body>
 
-<!-- Left sidebar -->
 <aside class="sidebar">
   <a class="logo-block" href="../index.html">
-    <span class="logo-square">HH</span>
-    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+    <span class="logo-mark">H</span>
+    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
   </a>
-  <nav class="side-menu">
-    <a class="menu-item" href="../index.html"><span class="menu-chip">01</span> Home</a>
-    <a class="menu-item" href="courses.html"><span class="menu-chip">02</span> Courses</a>
-    <a class="menu-item active" href="register.html"><span class="menu-chip">03</span> Register</a>
-    <a class="menu-item" href="mentors.html"><span class="menu-chip">04</span> Mentors</a>
-    <a class="menu-item" href="../admin.html"><span class="menu-chip">05</span> Admin</a>
+  <nav>
+    <p class="menu-label">Main Menu</p>
+    <div class="side-menu">
+      <a class="menu-item" href="../index.html"><span class="nav-num">01</span> Home</a>
+      <a class="menu-item" href="courses.html"><span class="nav-num">02</span> Courses</a>
+      <a class="menu-item active" href="register.html"><span class="nav-num">03</span> Register</a>
+      <a class="menu-item" href="mentors.html"><span class="nav-num">04</span> Mentors</a>
+      <a class="menu-item" href="../admin.html"><span class="nav-num">05</span> Admin</a>
+    </div>
   </nav>
-  <div class="side-note">
-    <strong>ICT Project</strong>
-    <p>Learn Skills, Build Your Future</p>
+  <div class="side-box">
+    <strong>Need help getting started?</strong>
+    <p>Register for a course and learn with a mentor.</p>
+    <a href="mentors.html">Meet the mentors &#8594;</a>
   </div>
 </aside>
 
 <main class="main">
-  <div class="top-row">
+  <div class="page-head">
     <div>
-      <span class="sticker">Join Hunar Hub</span>
       <h1>Student Registration</h1>
       <p class="sub">Fill this form to join a Hunar Hub course.</p>
     </div>
-    <form class="search-bar" onsubmit="return false;">
-      <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
-      <button type="submit">Go</button>
-    </form>
+    <a class="btn btn-light" href="courses.html">View Courses</a>
   </div>
 
-  <div class="chips">
-    <a class="chip yellow" href="courses.html">Web</a>
-    <a class="chip mint" href="courses.html">Design</a>
-    <a class="chip coral" href="courses.html">Marketing</a>
-    <a class="chip blue" href="courses.html">E-Commerce</a>
-    <a class="chip on" href="register.html">Register</a>
-  </div>
-
-  <form class="form-panel" id="registerForm" novalidate>
+  <form class="panel form-panel" id="registerForm" novalidate>
     <label for="fullName">Full Name</label>
     <input type="text" id="fullName" placeholder="Enter your full name">
     <p class="error" id="nameError"></p>

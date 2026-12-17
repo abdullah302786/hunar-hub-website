@@ -4,95 +4,54 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mentors - Hunar Hub</title>
-<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/style.css?v=3">
 </head>
 <body>
 
-<!-- Left sidebar -->
 <aside class="sidebar">
   <a class="logo-block" href="../index.html">
-    <span class="logo-square">HH</span>
-    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+    <span class="logo-mark">H</span>
+    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
   </a>
-  <nav class="side-menu">
-    <a class="menu-item" href="../index.html"><span class="menu-chip">01</span> Home</a>
-    <a class="menu-item" href="courses.html"><span class="menu-chip">02</span> Courses</a>
-    <a class="menu-item" href="register.html"><span class="menu-chip">03</span> Register</a>
-    <a class="menu-item active" href="mentors.html"><span class="menu-chip">04</span> Mentors</a>
-    <a class="menu-item" href="../admin.html"><span class="menu-chip">05</span> Admin</a>
+  <nav>
+    <p class="menu-label">Main Menu</p>
+    <div class="side-menu">
+      <a class="menu-item" href="../index.html"><span class="nav-num">01</span> Home</a>
+      <a class="menu-item" href="courses.html"><span class="nav-num">02</span> Courses</a>
+      <a class="menu-item" href="register.html"><span class="nav-num">03</span> Register</a>
+      <a class="menu-item active" href="mentors.html"><span class="nav-num">04</span> Mentors</a>
+      <a class="menu-item" href="../admin.html"><span class="nav-num">05</span> Admin</a>
+    </div>
   </nav>
-  <div class="side-note">
-    <strong>ICT Project</strong>
-    <p>Learn Skills, Build Your Future</p>
+  <div class="side-box">
+    <strong>Need help getting started?</strong>
+    <p>Register for a course and learn with a mentor.</p>
+    <a href="register.html">Register now &#8594;</a>
   </div>
 </aside>
 
 <main class="main">
-  <div class="top-row">
+  <div class="page-head">
     <div>
-      <span class="sticker mint">Mentors &amp; Services</span>
       <h1>Our Mentors and Services</h1>
       <p class="sub">Learn from experienced mentors.</p>
     </div>
-    <form class="search-bar" onsubmit="return false;">
-      <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
-      <button type="submit">Go</button>
-    </form>
+    <a class="btn" href="register.html">Register</a>
   </div>
 
-  <div class="chips">
-    <a class="chip on" href="mentors.html">All Mentors</a>
-    <a class="chip yellow" href="courses.html">Web</a>
-    <a class="chip mint" href="courses.html">Design</a>
-    <a class="chip coral" href="courses.html">Freelancing</a>
-  </div>
+  <div class="section-head"><h2>Our Mentors</h2></div>
+  <section class="panel list-panel">
+    <div class="list-row"><span class="avatar">M1</span><div class="who"><strong>Mentor 1</strong><span>Web Development</span></div><span class="tag blue">Web Development</span></div>
+    <div class="list-row"><span class="avatar">M2</span><div class="who"><strong>Mentor 2</strong><span>Graphic Design</span></div><span class="tag blue">Graphic Design</span></div>
+    <div class="list-row"><span class="avatar">M3</span><div class="who"><strong>Mentor 3</strong><span>Freelancing</span></div><span class="tag blue">Freelancing</span></div>
+  </section>
 
-  <div class="section-head">
-    <span class="sticker">Meet them</span>
-    <h2>Our Mentors</h2>
-  </div>
-
-  <!-- Mentors as horizontal list rows -->
-  <div class="list-rows">
-    <div class="list-row">
-      <span class="avatar">M1</span>
-      <div class="who"><strong>Mentor 1</strong><span>Web Development</span></div>
-      <span class="row-tag">Web</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">M2</span>
-      <div class="who"><strong>Mentor 2</strong><span>Graphic Design</span></div>
-      <span class="row-tag">Design</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">M3</span>
-      <div class="who"><strong>Mentor 3</strong><span>Freelancing</span></div>
-      <span class="row-tag">Freelance</span><span class="row-arrow">&#8594;</span>
-    </div>
-  </div>
-
-  <div class="section-head">
-    <span class="sticker blue">How we help</span>
-    <h2>Our Services</h2>
-  </div>
-
-  <div class="list-rows">
-    <div class="list-row">
-      <span class="avatar">&#129309;</span>
-      <div class="who"><strong>One-to-one mentorship</strong><span>Personal guidance from your mentor.</span></div>
-      <span class="row-tag">1 to 1</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">&#128736;</span>
-      <div class="who"><strong>Skill workshops</strong><span>Hands-on practice sessions.</span></div>
-      <span class="row-tag">Practice</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">&#129517;</span>
-      <div class="who"><strong>Career guidance</strong><span>Help choosing your career path.</span></div>
-      <span class="row-tag">Career</span><span class="row-arrow">&#8594;</span>
-    </div>
-  </div>
+  <div class="section-head"><h2>Our Services</h2></div>
+  <section class="panel list-panel">
+    <div class="list-row"><span class="avatar">&#129309;</span><div class="who"><strong>One-to-one mentorship</strong><span>Personal guidance from your mentor.</span></div><span class="tag">Mentorship</span></div>
+    <div class="list-row"><span class="avatar">&#128736;</span><div class="who"><strong>Skill workshops</strong><span>Hands-on practice sessions.</span></div><span class="tag">Workshops</span></div>
+    <div class="list-row"><span class="avatar">&#129517;</span><div class="who"><strong>Career guidance</strong><span>Help choosing your career path.</span></div><span class="tag">Guidance</span></div>
+  </section>
 
   <footer class="mini-footer">
     <span>&copy; 2026 Hunar Hub | ICT Project</span>
