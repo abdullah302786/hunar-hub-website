@@ -4,125 +4,97 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hunar Hub - Home</title>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
 
 <!-- Left sidebar -->
 <aside class="sidebar">
   <a class="logo-block" href="index.html">
-    <span class="logo-square">HH</span>
-    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+    <span class="logo-mark">H</span>
+    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
   </a>
-  <nav class="side-menu">
-    <a class="menu-item active" href="index.html"><span class="menu-chip">01</span> Home</a>
-    <a class="menu-item" href="pages/courses.html"><span class="menu-chip">02</span> Courses</a>
-    <a class="menu-item" href="pages/register.html"><span class="menu-chip">03</span> Register</a>
-    <a class="menu-item" href="pages/mentors.html"><span class="menu-chip">04</span> Mentors</a>
-    <a class="menu-item" href="admin.html"><span class="menu-chip">05</span> Admin</a>
+  <nav>
+    <p class="menu-label">Main Menu</p>
+    <div class="side-menu">
+      <a class="menu-item active" href="index.html"><span class="nav-num">01</span> Home</a>
+      <a class="menu-item" href="pages/courses.html"><span class="nav-num">02</span> Courses</a>
+      <a class="menu-item" href="pages/register.html"><span class="nav-num">03</span> Register</a>
+      <a class="menu-item" href="pages/mentors.html"><span class="nav-num">04</span> Mentors</a>
+      <a class="menu-item" href="admin.html"><span class="nav-num">05</span> Admin</a>
+    </div>
   </nav>
-  <div class="side-note">
-    <strong>ICT Project</strong>
-    <p>Empowering Youth with Practical Digital &amp; Vocational Skills</p>
+  <div class="side-box">
+    <strong>Need help getting started?</strong>
+    <p>Register for a course and learn with a mentor.</p>
+    <a href="pages/register.html">Register now &#8594;</a>
   </div>
 </aside>
 
-<!-- Main dashboard area -->
 <main class="main">
-  <div class="top-row">
+  <div class="page-head">
     <div>
-      <span class="sticker">Welcome</span>
       <h1>Welcome to Hunar Hub</h1>
-      <p class="sub">Pick a skill, join a course and learn from mentors.</p>
+      <p class="sub">Empowering Youth with Practical Digital &amp; Vocational Skills</p>
     </div>
-    <form class="search-bar" onsubmit="return false;">
-      <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
-      <button type="submit">Go</button>
-    </form>
+    <a class="btn" href="pages/register.html">Register</a>
   </div>
 
-  <div class="chips">
-    <a class="chip on" href="index.html">All Skills</a>
-    <a class="chip yellow" href="pages/courses.html">Web</a>
-    <a class="chip mint" href="pages/courses.html">Design</a>
-    <a class="chip coral" href="pages/courses.html">Marketing</a>
-    <a class="chip blue" href="pages/courses.html">E-Commerce</a>
-    <a class="chip" href="pages/mentors.html">Mentorship</a>
-  </div>
-
-  <div class="section-head">
-    <span class="sticker mint">Start here</span>
-    <h2>Our Courses</h2>
-  </div>
-  <p>Practical skills for students and freelancers.</p>
-
-  <!-- Bento grid: uneven tiles, not uniform cards -->
-  <section class="bento">
-    <div class="tile tile-large yellow">
-      <span class="tag">Our Mission</span>
-      <h3>Empowering Youth with Practical Digital &amp; Vocational Skills</h3>
+  <!-- Welcome panel -->
+  <section class="welcome">
+    <div>
+      <p class="eyebrow">Community Learning Platform</p>
+      <h2>Learn practical skills with industry mentors</h2>
       <p>Hunar Hub is a community-driven learning and skill-development platform designed to connect students and freelancers with industry mentors. Our mission is to bridge the gap between academic education and market-ready skills through hands-on workshops in Web Development, Graphic Design, Digital Marketing, and E-Commerce.</p>
-      <a class="btn blue" href="pages/register.html">Register Now</a>
-      <a class="btn white" href="pages/courses.html">View Courses</a>
+      <div class="actions">
+        <a class="btn btn-white" href="pages/register.html">Register Now</a>
+        <a class="btn btn-outline" href="pages/courses.html">View Courses</a>
+      </div>
     </div>
-    <div class="tile tile-wide tile-img">
-      <img src="images/banner.jpg" alt="Students learning digital skills at Hunar Hub">
-    </div>
-    <div class="tile blue">
-      <span class="tag">Course</span>
-      <h3>Web Development</h3>
-      <p>Learn HTML, CSS and JavaScript and build your own websites.</p>
-    </div>
-    <div class="tile mint">
-      <span class="tag">Course</span>
-      <h3>Graphic Design</h3>
-      <p>Design posters, logos and social media posts with creativity.</p>
-    </div>
-    <div class="tile coral">
-      <span class="tag">Course</span>
-      <h3>Digital Marketing</h3>
-      <p>Promote brands and products using social media and online ads.</p>
-    </div>
-    <div class="tile">
-      <span class="tag">Course</span>
-      <h3>E-Commerce</h3>
-      <p>Start and manage your own online store step by step.</p>
-    </div>
-    <div class="tile tile-wide yellow">
-      <span class="tag">Course</span>
-      <h3>Video Editing</h3>
-      <p>Edit videos for YouTube, social media and clients.</p>
-    </div>
-    <div class="tile black">
-      <span class="tag">Support</span>
-      <h3>Mentorship</h3>
-      <p>Learn directly from industry mentors and freelancers.</p>
-    </div>
+    <img src="images/banner.jpg" alt="Students learning digital skills at Hunar Hub">
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat"><p class="label">Total Students</p><p class="value">120</p><p class="note">Learning with us</p></div>
+    <div class="stat"><p class="label">Courses</p><p class="value">5</p><p class="note">Practical skills</p></div>
+    <div class="stat"><p class="label">Mentors</p><p class="value">3</p><p class="note">Industry guidance</p></div>
+    <div class="stat"><p class="label">Team Members</p><p class="value">3</p><p class="note">ICT project team</p></div>
   </section>
 
   <div class="section-head">
-    <span class="sticker blue">The Team</span>
+    <h2>Our Courses</h2>
+    <a href="pages/courses.html">View courses &#8594;</a>
+  </div>
+  <p class="sub" style="color:#64748b; margin:-8px 0 16px;">Practical skills for students and freelancers.</p>
+
+  <section class="course-grid">
+    <article class="panel course"><div class="course-icon">&#128187;</div><div><h3>Web Development</h3><p>Learn HTML, CSS and JavaScript and build your own websites.</p><span class="tag blue">Development</span></div></article>
+    <article class="panel course"><div class="course-icon">&#127912;</div><div><h3>Graphic Design</h3><p>Design posters, logos and social media posts with creativity.</p><span class="tag blue">Design</span></div></article>
+    <article class="panel course"><div class="course-icon">&#128241;</div><div><h3>Digital Marketing</h3><p>Promote brands and products using social media and online ads.</p><span class="tag blue">Marketing</span></div></article>
+    <article class="panel course"><div class="course-icon">&#128722;</div><div><h3>E-Commerce</h3><p>Start and manage your own online store step by step.</p><span class="tag blue">Business</span></div></article>
+    <article class="panel course"><div class="course-icon">&#127916;</div><div><h3>Video Editing</h3><p>Edit videos for YouTube, social media and clients.</p><span class="tag blue">Media</span></div></article>
+    <article class="panel course"><div class="course-icon">&#129309;</div><div><h3>Mentorship</h3><p>Learn directly from industry mentors and freelancers.</p><span class="tag">Guidance</span></div></article>
+  </section>
+
+  <div class="section-head">
+    <h2>Our Mentors</h2>
+    <a href="pages/mentors.html">Mentors and services &#8594;</a>
+  </div>
+  <section class="panel list-panel">
+    <div class="list-row"><span class="avatar">M1</span><div class="who"><strong>Mentor 1</strong><span>Web Development</span></div><span class="tag blue">Web</span></div>
+    <div class="list-row"><span class="avatar">M2</span><div class="who"><strong>Mentor 2</strong><span>Graphic Design</span></div><span class="tag blue">Design</span></div>
+    <div class="list-row"><span class="avatar">M3</span><div class="who"><strong>Mentor 3</strong><span>Freelancing</span></div><span class="tag blue">Freelancing</span></div>
+  </section>
+
+  <div class="section-head">
     <h2>Project Team Members</h2>
   </div>
-
-  <!-- Team as list rows, not cards -->
-  <div class="list-rows">
-    <div class="list-row">
-      <span class="avatar">I</span>
-      <div class="who"><strong>ibrahim</strong><span>Member 1 (Leader): ibrahim - Reg# [261401033]</span></div>
-      <span class="row-tag">Leader</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">AA</span>
-      <div class="who"><strong>arooba ahmed</strong><span>Member 2: [arooba ahmed] - Reg# [261401010]</span></div>
-      <span class="row-tag">Member</span><span class="row-arrow">&#8594;</span>
-    </div>
-    <div class="list-row">
-      <span class="avatar">SF</span>
-      <div class="who"><strong>samar fatima</strong><span>Member 3: [samar fatima] - Reg# [261401001]</span></div>
-      <span class="row-tag">Member</span><span class="row-arrow">&#8594;</span>
-    </div>
-  </div>
+  <section class="panel list-panel">
+    <div class="list-row"><span class="avatar">I</span><div class="who"><strong>ibrahim</strong><span>Member 1 (Leader): ibrahim - Reg# [261401033]</span></div><span class="tag">Leader</span></div>
+    <div class="list-row"><span class="avatar">AA</span><div class="who"><strong>arooba ahmed</strong><span>Member 2: [arooba ahmed] - Reg# [261401010]</span></div><span class="tag blue">Member</span></div>
+    <div class="list-row"><span class="avatar">SF</span><div class="who"><strong>samar fatima</strong><span>Member 3: [samar fatima] - Reg# [261401001]</span></div><span class="tag blue">Member</span></div>
+  </section>
 
   <footer class="mini-footer">
     <span>&copy; 2026 Hunar Hub | IST Fall 2026 ICT Semester Project</span>
