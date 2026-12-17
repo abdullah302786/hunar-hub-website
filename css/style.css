@@ -1,0 +1,52 @@
+/* Hunar Hub - main stylesheet */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f4f8f7; color: #1f2a2e; line-height: 1.6; }
+a { color: #0b6e5d; }
+.site-header { background: linear-gradient(135deg, #063f38, #0b6e5d); color: #fff; text-align: center; padding: 34px 16px 26px; }
+.site-header h1 { margin: 0; font-size: 42px; letter-spacing: 1px; }
+.site-header p { margin: 6px 0 0; color: #ffe1a8; font-size: 18px; }
+.main-nav { position: sticky; top: 0; z-index: 10; background: #083f37; text-align: center; padding: 12px 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+.main-nav a { color: #fff; text-decoration: none; font-weight: bold; margin: 0 14px; padding: 6px 10px; border-radius: 20px; }
+.main-nav a:hover, .main-nav a.active { background: #f2a93b; color: #083f37; }
+.container { max-width: 1080px; margin: 0 auto; padding: 28px 18px 40px; }
+.hero { text-align: center; background: #fff; border-radius: 16px; padding: 30px 22px; box-shadow: 0 4px 18px rgba(0,0,0,0.08); }
+.hero h2 { color: #083f37; font-size: 32px; margin: 8px 0; }
+.hero-img { width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; margin-top: 16px; }
+.btn { display: inline-block; background: #f2a93b; color: #083f37; border: none; padding: 12px 26px; border-radius: 26px; font-size: 16px; font-weight: bold; text-decoration: none; cursor: pointer; margin: 6px; }
+.btn:hover { background: #0b6e5d; color: #fff; }
+.btn-green { background: #0b6e5d; color: #fff; }
+.btn-green:hover { background: #083f37; }
+.section-title { text-align: center; color: #083f37; margin: 38px 0 6px; font-size: 28px; }
+.section-sub { text-align: center; color: #5a6b70; margin-top: 0; }
+.cards { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; margin-top: 20px; }
+.card { background: #fff; border-top: 5px solid #0b6e5d; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); padding: 22px; width: 300px; }
+.card h3 { margin-top: 0; color: #083f37; }
+.card .icon { font-size: 34px; }
+.card.amber { border-top-color: #f2a93b; }
+.team-list { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; list-style: none; padding: 0; }
+.team-list li { background: #083f37; color: #fff; border-radius: 12px; padding: 20px 28px; text-align: center; min-width: 220px; }
+.team-list strong { color: #f2a93b; display: block; font-size: 18px; }
+.form-box { background: #fff; max-width: 640px; margin: 24px auto; padding: 28px; border-radius: 14px; box-shadow: 0 4px 18px rgba(0,0,0,0.10); }
+.form-box label { display: block; font-weight: bold; margin: 16px 0 6px; color: #083f37; }
+.form-box input[type="text"], .form-box input[type="email"], .form-box input[type="tel"], .form-box input[type="password"], .form-box select, .form-box textarea { width: 100%; padding: 11px 12px; border: 1px solid #b9cbc8; border-radius: 8px; font-size: 15px; font-family: inherit; }
+.form-box input:focus, .form-box select:focus, .form-box textarea:focus { outline: 2px solid #0b6e5d; border-color: #0b6e5d; }
+.radio-row label { display: inline-block; font-weight: normal; margin: 4px 18px 4px 0; }
+.error { color: #c0392b; font-size: 14px; margin: 4px 0 0; min-height: 18px; }
+.message { text-align: center; font-weight: bold; padding: 12px; border-radius: 8px; margin-top: 16px; }
+.message.success { background: #e2f4ea; color: #14663c; border: 1px solid #57b47e; }
+.message.fail { background: #fdecea; color: #b3261e; border: 1px solid #e08a84; }
+.stats { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+.stat-card { background: linear-gradient(135deg, #0b6e5d, #083f37); color: #fff; border-radius: 14px; padding: 24px; width: 220px; text-align: center; }
+.stat-card .number { font-size: 38px; font-weight: bold; color: #f2a93b; display: block; }
+table { width: 100%; border-collapse: collapse; background: #fff; margin-top: 16px; box-shadow: 0 3px 12px rgba(0,0,0,0.07); }
+th { background: #083f37; color: #fff; padding: 12px; text-align: left; }
+td { padding: 11px 12px; border-bottom: 1px solid #e1eae8; }
+tr:nth-child(even) td { background: #eef6f4; }
+.site-footer { background: #063f38; color: #d7e8e4; text-align: center; padding: 24px 16px; margin-top: 10px; }
+.site-footer a { color: #f2a93b; }
+@media (max-width: 700px) {
+  .site-header h1 { font-size: 30px; }
+  .main-nav a { display: inline-block; margin: 4px; }
+  .card, .stat-card { width: 100%; }
+  .hero h2 { font-size: 24px; }
+}

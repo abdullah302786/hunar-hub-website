@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - Hunar Hub</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+#dashboard { display: none; }
+.hint { text-align: center; color: #5a6b70; font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="site-header">
+<h1>Hunar Hub</h1>
+<p>Learn Skills, Build Your Future</p>
+</header>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="pages/courses.html">Courses</a>
+<a href="pages/register.html">Register</a>
+<a href="pages/mentors.html">Mentors</a>
+<a href="admin.html" class="active">Admin</a>
+</nav>
+<main class="container">
+<section id="loginSection">
+<h2 class="section-title">Admin Login</h2>
+<p class="section-sub">Login to see the dashboard.</p>
+<form class="form-box" id="loginForm">
+<label for="username">Username</label>
+<input type="text" id="username" placeholder="Enter username">
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="Enter password">
+<br><br>
+<button type="submit" class="btn btn-green">Login</button>
+<div id="loginResult"></div>
+<p class="hint">Demo login: admin / admin123</p>
+</form>
+</section>
+<section id="dashboard">
+<h2 class="section-title">Admin Dashboard</h2>
+<p class="section-sub">Welcome, Admin!</p>
+<div class="stats">
+<div class="stat-card"><span class="number">120</span>Total Students</div>
+<div class="stat-card"><span class="number">5</span>Courses</div>
+<div class="stat-card"><span class="number">4</span>Mentors</div>
+<div class="stat-card"><span class="number">35</span>Registrations</div>
+</div>
+<h3 class="section-title">Recent Registrations</h3>
+<table>
+<tr><th>Name</th><th>Email</th><th>Course</th><th>Status</th></tr>
+<tr><td>Ali Raza</td><td>ali@example.com</td><td>Web Development</td><td>Approved</td></tr>
+<tr><td>Fatima Noor</td><td>fatima@example.com</td><td>Graphic Design</td><td>Pending</td></tr>
+<tr><td>Usman Tariq</td><td>usman@example.com</td><td>Digital Marketing</td><td>Approved</td></tr>
+<tr><td>Ayesha Khan</td><td>ayesha@example.com</td><td>E-Commerce</td><td>Pending</td></tr>
+</table>
+<br>
+<button class="btn" id="logoutBtn">Logout</button>
+</section>
+</main>
+<footer class="site-footer">
+<p>&copy; 2026 Hunar Hub | ICT Project</p>
+</footer>
+<script>
+var loginForm = document.getElementById("loginForm");
+loginForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+  var username = document.getElementById("username").value;
+  var password = document.getElementById("password").value;
+  var result = document.getElementById("loginResult");
+  if (username === "admin" && password === "admin123") {
+    document.getElementById("loginSection").style.display = "none";
+    document.getElementById("dashboard").style.display = "block";
+  } else {
+    result.textContent = "Wrong username or password. Try again.";
+    result.className = "message fail";
+  }
+});
+document.getElementById("logoutBtn").addEventListener("click", function () {
+  document.getElementById("dashboard").style.display = "none";
+  document.getElementById("loginSection").style.display = "block";
+  loginForm.reset();
+  document.getElementById("loginResult").textContent = "";
+});
+</script>
+</body>
+</html>
