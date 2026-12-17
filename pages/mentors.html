@@ -8,57 +8,97 @@
 </head>
 <body>
 
-<!-- Floating pill navigation -->
-<div class="pill-nav-wrap">
-  <nav class="pill-nav">
-    <a class="logo" href="../index.html"><span class="logo-badge">H</span> Hunar Hub</a>
-    <div class="nav-links">
-      <a href="../index.html">Home</a>
-      <a href="courses.html">Courses</a>
-      <a href="register.html">Register</a>
-      <a href="mentors.html" class="active">Mentors</a>
-      <a href="../admin.html">Admin</a>
-    </div>
+<!-- Left sidebar -->
+<aside class="sidebar">
+  <a class="logo-block" href="../index.html">
+    <span class="logo-square">HH</span>
+    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+  </a>
+  <nav class="side-menu">
+    <a class="menu-item" href="../index.html"><span class="menu-chip">01</span> Home</a>
+    <a class="menu-item" href="courses.html"><span class="menu-chip">02</span> Courses</a>
+    <a class="menu-item" href="register.html"><span class="menu-chip">03</span> Register</a>
+    <a class="menu-item active" href="mentors.html"><span class="menu-chip">04</span> Mentors</a>
+    <a class="menu-item" href="../admin.html"><span class="menu-chip">05</span> Admin</a>
   </nav>
-</div>
+  <div class="side-note">
+    <strong>ICT Project</strong>
+    <p>Learn Skills, Build Your Future</p>
+  </div>
+</aside>
 
-<main class="container">
-  <div class="page-hero">
-    <span class="label">Mentors &amp; Services</span>
-    <h2>Our Mentors and <span class="grad">Services</span></h2>
-    <p class="section-sub">Learn from experienced mentors.</p>
+<main class="main">
+  <div class="top-row">
+    <div>
+      <span class="sticker mint">Mentors &amp; Services</span>
+      <h1>Our Mentors and Services</h1>
+      <p class="sub">Learn from experienced mentors.</p>
+    </div>
+    <form class="search-bar" onsubmit="return false;">
+      <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
+      <button type="submit">Go</button>
+    </form>
   </div>
 
-  <section class="section">
-    <div class="section-head">
-      <span class="label">Meet them</span>
-      <h3 class="section-title">Our Mentors</h3>
-    </div>
-    <div class="cards">
-      <div class="card"><div class="icon">&#128187;</div><h3>Mentor 1</h3><p>Web Development</p></div>
-      <div class="card"><div class="icon">&#127912;</div><h3>Mentor 2</h3><p>Graphic Design</p></div>
-      <div class="card"><div class="icon">&#128188;</div><h3>Mentor 3</h3><p>Freelancing</p></div>
-    </div>
-  </section>
+  <div class="chips">
+    <a class="chip on" href="mentors.html">All Mentors</a>
+    <a class="chip yellow" href="courses.html">Web</a>
+    <a class="chip mint" href="courses.html">Design</a>
+    <a class="chip coral" href="courses.html">Freelancing</a>
+  </div>
 
-  <section class="section">
-    <div class="section-head">
-      <span class="label">How we help</span>
-      <h3 class="section-title">Our Services</h3>
+  <div class="section-head">
+    <span class="sticker">Meet them</span>
+    <h2>Our Mentors</h2>
+  </div>
+
+  <!-- Mentors as horizontal list rows -->
+  <div class="list-rows">
+    <div class="list-row">
+      <span class="avatar">M1</span>
+      <div class="who"><strong>Mentor 1</strong><span>Web Development</span></div>
+      <span class="row-tag">Web</span><span class="row-arrow">&#8594;</span>
     </div>
-    <div class="cards">
-      <div class="card"><div class="icon">&#129309;</div><h3>One-to-one mentorship</h3><p>Personal guidance from your mentor.</p></div>
-      <div class="card"><div class="icon">&#128736;</div><h3>Skill workshops</h3><p>Hands-on practice sessions.</p></div>
-      <div class="card"><div class="icon">&#129517;</div><h3>Career guidance</h3><p>Help choosing your career path.</p></div>
+    <div class="list-row">
+      <span class="avatar">M2</span>
+      <div class="who"><strong>Mentor 2</strong><span>Graphic Design</span></div>
+      <span class="row-tag">Design</span><span class="row-arrow">&#8594;</span>
     </div>
-  </section>
+    <div class="list-row">
+      <span class="avatar">M3</span>
+      <div class="who"><strong>Mentor 3</strong><span>Freelancing</span></div>
+      <span class="row-tag">Freelance</span><span class="row-arrow">&#8594;</span>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <span class="sticker blue">How we help</span>
+    <h2>Our Services</h2>
+  </div>
+
+  <div class="list-rows">
+    <div class="list-row">
+      <span class="avatar">&#129309;</span>
+      <div class="who"><strong>One-to-one mentorship</strong><span>Personal guidance from your mentor.</span></div>
+      <span class="row-tag">1 to 1</span><span class="row-arrow">&#8594;</span>
+    </div>
+    <div class="list-row">
+      <span class="avatar">&#128736;</span>
+      <div class="who"><strong>Skill workshops</strong><span>Hands-on practice sessions.</span></div>
+      <span class="row-tag">Practice</span><span class="row-arrow">&#8594;</span>
+    </div>
+    <div class="list-row">
+      <span class="avatar">&#129517;</span>
+      <div class="who"><strong>Career guidance</strong><span>Help choosing your career path.</span></div>
+      <span class="row-tag">Career</span><span class="row-arrow">&#8594;</span>
+    </div>
+  </div>
+
+  <footer class="mini-footer">
+    <span>&copy; 2026 Hunar Hub | ICT Project</span>
+    <span><a href="../index.html">Home</a><a href="register.html">Register</a><a href="../admin.html">Admin</a></span>
+  </footer>
 </main>
-
-<footer class="site-footer">
-  <a class="logo" href="../index.html"><span class="logo-badge">H</span> Hunar Hub</a>
-  <p>Learn Skills, Build Your Future</p>
-  <p>&copy; 2026 Hunar Hub | ICT Project</p>
-</footer>
 
 </body>
 </html>
