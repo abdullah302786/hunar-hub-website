@@ -7,44 +7,79 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header class="site-header">
-<h1>Hunar Hub</h1>
-<p>Empowering Youth with Practical Digital &amp; Vocational Skills</p>
-</header>
-<nav class="main-nav">
-<a href="index.html" class="active">Home</a>
-<a href="pages/courses.html">Courses &amp; Schedule</a>
-<a href="pages/register.html">Register Now</a>
-<a href="pages/mentors.html">Mentors &amp; Services</a>
-<a href="admin.html">Admin</a>
-</nav>
+
+<!-- Floating pill navigation -->
+<div class="pill-nav-wrap">
+  <nav class="pill-nav">
+    <a class="logo" href="index.html"><span class="logo-badge">H</span> Hunar Hub</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="pages/courses.html">Courses &amp; Schedule</a>
+      <a href="pages/mentors.html">Mentors &amp; Services</a>
+      <a href="admin.html">Admin</a>
+      <a href="pages/register.html" class="nav-cta">Register Now</a>
+    </div>
+  </nav>
+</div>
+
 <main class="container">
-<section class="hero">
-<h2>Welcome to Hunar Hub</h2>
-<p>Hunar Hub is a community-driven learning and skill-development platform designed to connect students and freelancers with industry mentors. Our mission is to bridge the gap between academic education and market-ready skills through hands-on workshops in Web Development, Graphic Design, Digital Marketing, and E-Commerce.</p>
-<a class="btn" href="pages/register.html">Register Now</a>
-<a class="btn btn-green" href="pages/courses.html">View Courses</a>
-<img src="images/banner.jpg" alt="Students learning digital skills at Hunar Hub" class="hero-img">
-</section>
-<h2 class="section-title">Our Courses</h2>
-<p class="section-sub">Practical skills for students and freelancers.</p>
-<section class="cards">
-<div class="card"><div class="icon">💻</div><h3>Web Development</h3><p>Learn HTML, CSS and JavaScript and build your own websites.</p></div>
-<div class="card amber"><div class="icon">🎨</div><h3>Graphic Design</h3><p>Design posters, logos and social media posts with creativity.</p></div>
-<div class="card"><div class="icon">📱</div><h3>Digital Marketing</h3><p>Promote brands and products using social media and online ads.</p></div>
-<div class="card amber"><div class="icon">🛒</div><h3>E-Commerce</h3><p>Start and manage your own online store step by step.</p></div>
-<div class="card"><div class="icon">🎬</div><h3>Video Editing</h3><p>Edit videos for YouTube, social media and clients.</p></div>
-<div class="card amber"><div class="icon">🤝</div><h3>Mentorship</h3><p>Learn directly from industry mentors and freelancers.</p></div>
-</section>
-<h2 class="section-title">Project Team Members</h2>
-<ul class="team-list">
-<li><strong>Member 1 (Leader):</strong> ibrahim - Reg# [261401033]</li>
-<li><strong>Member 2:</strong> [arooba ahmed] - Reg# [261401010]</li>
-<li><strong>Member 3:</strong> [samar fatima] - Reg# [261401001]</li>
-</ul>
+
+  <!-- Split hero -->
+  <section class="hero">
+    <div>
+      <span class="badge">Empowering Youth with Practical Digital &amp; Vocational Skills</span>
+      <h1>Welcome to <span class="grad">Hunar Hub</span></h1>
+      <p>Hunar Hub is a community-driven learning and skill-development platform designed to connect students and freelancers with industry mentors. Our mission is to bridge the gap between academic education and market-ready skills through hands-on workshops in Web Development, Graphic Design, Digital Marketing, and E-Commerce.</p>
+      <div class="hero-buttons">
+        <a class="btn" href="pages/register.html">Register Now</a>
+        <a class="btn btn-light" href="pages/courses.html">View Courses</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <img src="images/banner.jpg" alt="Students learning digital skills at Hunar Hub" class="hero-img" style="position:relative; z-index:1; width:100%; border-radius:20px; display:block;">
+      <div class="hero-mini">Web Development <span>&#8599;</span></div>
+      <div class="hero-mini">Graphic Design <span>&#8599;</span></div>
+      <div class="hero-mini">Digital Marketing <span>&#8599;</span></div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="section">
+    <div class="section-head">
+      <span class="label">What you can learn</span>
+      <h2 class="section-title">Our Courses</h2>
+      <p class="section-sub">Practical skills for students and freelancers.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="icon">&#128187;</div><h3>Web Development</h3><p>Learn HTML, CSS and JavaScript and build your own websites.</p></div>
+      <div class="card"><div class="icon">&#127912;</div><h3>Graphic Design</h3><p>Design posters, logos and social media posts with creativity.</p></div>
+      <div class="card"><div class="icon">&#128241;</div><h3>Digital Marketing</h3><p>Promote brands and products using social media and online ads.</p></div>
+      <div class="card"><div class="icon">&#128722;</div><h3>E-Commerce</h3><p>Start and manage your own online store step by step.</p></div>
+      <div class="card"><div class="icon">&#127916;</div><h3>Video Editing</h3><p>Edit videos for YouTube, social media and clients.</p></div>
+      <div class="card"><div class="icon">&#129309;</div><h3>Mentorship</h3><p>Learn directly from industry mentors and freelancers.</p></div>
+    </div>
+  </section>
+
+  <!-- Project team -->
+  <section class="section">
+    <div class="section-head">
+      <span class="label">Our team</span>
+      <h2 class="section-title">Project Team Members</h2>
+    </div>
+    <div class="cards">
+      <div class="card team-card"><div class="avatar">I</div><h3>ibrahim</h3><p><span class="role">Member 1 (Leader):</span> ibrahim - Reg# [261401033]</p></div>
+      <div class="card team-card"><div class="avatar">AA</div><h3>arooba ahmed</h3><p><span class="role">Member 2:</span> [arooba ahmed] - Reg# [261401010]</p></div>
+      <div class="card team-card"><div class="avatar">SF</div><h3>samar fatima</h3><p><span class="role">Member 3:</span> [samar fatima] - Reg# [261401001]</p></div>
+    </div>
+  </section>
+
 </main>
+
 <footer class="site-footer">
-<p>&copy; 2026 Hunar Hub | IST Fall 2026 ICT Semester Project</p>
+  <a class="logo" href="index.html"><span class="logo-badge">H</span> Hunar Hub</a>
+  <p>Empowering Youth with Practical Digital &amp; Vocational Skills</p>
+  <p>&copy; 2026 Hunar Hub | IST Fall 2026 ICT Semester Project</p>
 </footer>
+
 </body>
 </html>
