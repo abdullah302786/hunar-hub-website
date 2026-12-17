@@ -7,33 +7,50 @@
 <link rel="stylesheet" href="css/style.css">
 <style>
 #dashboard { display: none; }
-.hint { text-align: center; color: #64748b; font-size: 14px; }
+.hint { text-align: center; font-weight: 700; }
 </style>
 </head>
 <body>
 
-<!-- Floating pill navigation -->
-<div class="pill-nav-wrap">
-  <nav class="pill-nav">
-    <a class="logo" href="index.html"><span class="logo-badge">H</span> Hunar Hub</a>
-    <div class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="pages/courses.html">Courses</a>
-      <a href="pages/register.html">Register</a>
-      <a href="pages/mentors.html">Mentors</a>
-      <a href="admin.html" class="active">Admin</a>
-    </div>
+<!-- Left sidebar -->
+<aside class="sidebar">
+  <a class="logo-block" href="index.html">
+    <span class="logo-square">HH</span>
+    <span><strong>Hunar Hub</strong><small>Skill App</small></span>
+  </a>
+  <nav class="side-menu">
+    <a class="menu-item" href="index.html"><span class="menu-chip">01</span> Home</a>
+    <a class="menu-item" href="pages/courses.html"><span class="menu-chip">02</span> Courses</a>
+    <a class="menu-item" href="pages/register.html"><span class="menu-chip">03</span> Register</a>
+    <a class="menu-item" href="pages/mentors.html"><span class="menu-chip">04</span> Mentors</a>
+    <a class="menu-item active" href="admin.html"><span class="menu-chip">05</span> Admin</a>
   </nav>
-</div>
+  <div class="side-note">
+    <strong>ICT Project</strong>
+    <p>Learn Skills, Build Your Future</p>
+  </div>
+</aside>
 
-<main class="container">
+<main class="main">
   <section id="loginSection">
-    <div class="page-hero">
-      <span class="label">Admin Area</span>
-      <h2>Admin <span class="grad">Login</span></h2>
-      <p class="section-sub">Login to see the dashboard.</p>
+    <div class="top-row">
+      <div>
+        <span class="sticker">Admin Area</span>
+        <h1>Admin Login</h1>
+        <p class="sub">Login to see the dashboard.</p>
+      </div>
+      <form class="search-bar" onsubmit="return false;">
+        <input type="text" placeholder="Search a skill..." aria-label="Search a skill">
+        <button type="submit">Go</button>
+      </form>
     </div>
-    <form class="form-box" id="loginForm">
+    <div class="chips">
+      <a class="chip on" href="admin.html">Admin</a>
+      <a class="chip yellow" href="pages/register.html">Registrations</a>
+      <a class="chip mint" href="pages/courses.html">Courses</a>
+      <a class="chip coral" href="pages/mentors.html">Mentors</a>
+    </div>
+    <form class="form-panel" id="loginForm">
       <label for="username">Username</label>
       <input type="text" id="username" placeholder="Enter username">
       <label for="password">Password</label>
@@ -45,18 +62,28 @@
   </section>
 
   <section id="dashboard">
-    <div class="page-hero">
-      <span class="label">Dashboard</span>
-      <h2>Admin <span class="grad">Dashboard</span></h2>
-      <p class="section-sub">Welcome, Admin!</p>
+    <div class="top-row">
+      <div>
+        <span class="sticker mint">Dashboard</span>
+        <h1>Admin Dashboard</h1>
+        <p class="sub">Welcome, Admin!</p>
+      </div>
     </div>
-    <div class="stats">
-      <div class="stat-card"><span class="number grad">120</span>Total Students</div>
-      <div class="stat-card"><span class="number grad">5</span>Courses</div>
-      <div class="stat-card"><span class="number grad">4</span>Mentors</div>
-      <div class="stat-card"><span class="number grad">35</span>Registrations</div>
+
+    <!-- Stats as bento tiles -->
+    <section class="bento">
+      <div class="tile tile-wide yellow"><span class="big">120</span>Total Students</div>
+      <div class="tile blue"><span class="big">5</span>Courses</div>
+      <div class="tile mint"><span class="big">4</span>Mentors</div>
+      <div class="tile tile-wide coral"><span class="big">35</span>Registrations</div>
+      <div class="tile black"><span class="tag">Hunar Hub</span><h3>Admin</h3><p>Dashboard</p></div>
+      <div class="tile"><span class="tag">Status</span><h3>Open</h3><p>Registrations</p></div>
+    </section>
+
+    <div class="section-head">
+      <span class="sticker blue">Latest</span>
+      <h2>Recent Registrations</h2>
     </div>
-    <h3 class="section-title">Recent Registrations</h3>
     <div class="table-wrap">
       <table>
         <thead>
@@ -70,16 +97,14 @@
         </tbody>
       </table>
     </div>
-    <br>
     <button class="btn" id="logoutBtn">Logout</button>
   </section>
-</main>
 
-<footer class="site-footer">
-  <a class="logo" href="index.html"><span class="logo-badge">H</span> Hunar Hub</a>
-  <p>Learn Skills, Build Your Future</p>
-  <p>&copy; 2026 Hunar Hub | ICT Project</p>
-</footer>
+  <footer class="mini-footer">
+    <span>&copy; 2026 Hunar Hub | ICT Project</span>
+    <span><a href="index.html">Home</a><a href="pages/register.html">Register</a><a href="pages/mentors.html">Mentors</a></span>
+  </footer>
+</main>
 
 <script>
 var loginForm = document.getElementById("loginForm");
