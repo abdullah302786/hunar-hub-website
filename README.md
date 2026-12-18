@@ -1,5 +1,5 @@
 # Hunar Hub Website
-
+updated project description 
 An online skill development and mentorship platform built for our ICT Project.
 
 ## Pages and Features
