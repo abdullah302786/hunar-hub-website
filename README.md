@@ -31,7 +31,7 @@ An online skill development and mentorship platform built for our ICT Project. H
 
 | Team Member | Role | Tasks |
 | --- | --- | --- |
-| Ibrahim Abdullah (abdullah302786) | Team Leader | Repository setup (#1), home page and navigation (#2) |
+| Muhammad Ibrahim (abdullah302786) | Team Leader | Repository setup (#1), home page and navigation (#2) |
 | Arooba Ahmed (aroobaahmed2525) | Developer | Courses and workshops table page (#4), registration form with JS validation (#5), About page and website completion |
 | Samar Fatima (samartts397-oss) | Designer & Developer | CSS styling and responsive design (#3), mentors page and GitHub Pages deployment (#6) |
 
