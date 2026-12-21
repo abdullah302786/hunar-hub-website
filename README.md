@@ -7,7 +7,7 @@ An online skill development and mentorship platform built for our ICT Project.
 - `index.html` - Home dashboard with left sidebar, welcome panel, course panels and project team list
 - `pages/register.html` - Student registration form with JavaScript validation
 - `pages/mentors.html` - Mentors and services page
-- `pages/courses.html` - Courses and workshops table page (in progress)
+- `pages/courses.html` - Courses and workshops table page with registration links
 - `pages/admin.html` - Admin dashboard with login simulation (demo: admin / admin123)
 - `admin.html` - Redirect page to `pages/admin.html` (old link)
 

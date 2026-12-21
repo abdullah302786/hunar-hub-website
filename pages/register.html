@@ -4,84 +4,106 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Register - Hunar Hub</title>
+<meta name="description" content="Register for a Hunar Hub course in web development, graphic design, digital marketing, e-commerce or video editing.">
 <link rel="stylesheet" href="../css/style.css?v=4">
 </head>
 <body>
-
 <aside class="sidebar">
-  <a class="logo-block" href="../index.html">
-    <span class="logo-mark">H</span>
-    <span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
-  </a>
-  <nav>
-    <p class="menu-label">Main Menu</p>
-    <div class="side-menu">
-      <a class="menu-item" href="../index.html"><span class="nav-num">01</span> Home</a>
-      <a class="menu-item" href="courses.html"><span class="nav-num">02</span> Courses</a>
-      <a class="menu-item active" href="register.html"><span class="nav-num">03</span> Register</a>
-      <a class="menu-item" href="mentors.html"><span class="nav-num">04</span> Mentors</a>
-      <a class="menu-item" href="admin.html"><span class="nav-num">05</span> Admin</a>
-    </div>
-  </nav>
-  <div class="side-box">
-    <strong>Need help getting started?</strong>
-    <p>Register for a course and learn with a mentor.</p>
-    <a href="mentors.html">Meet the mentors &#8594;</a>
-  </div>
+<a class="logo-block" href="../index.html">
+<span class="logo-mark">H</span>
+<span><strong>Hunar Hub</strong><small>Learn Skills, Build Your Future</small></span>
+</a>
+<nav aria-label="Primary">
+<p class="menu-label">Main Menu</p>
+<div class="side-menu">
+<a class="menu-item" href="../index.html"><span class="nav-num">01</span>Home</a>
+<a class="menu-item" href="courses.html"><span class="nav-num">02</span>Courses</a>
+<a class="menu-item active" href="register.html" aria-current="page"><span class="nav-num">03</span>Register</a>
+<a class="menu-item" href="mentors.html"><span class="nav-num">04</span>Mentors</a>
+<a class="menu-item" href="admin.html"><span class="nav-num">05</span>Admin</a>
+</div>
+</nav>
+<div class="side-box">
+<strong>Need help getting started?</strong>
+<p>Compare courses first, then register for the one that fits your goals.</p>
+<a href="courses.html">Browse courses &#8594;</a>
+</div>
 </aside>
-
 <main class="main">
-  <div class="page-head">
-    <div>
-      <h1>Student Registration</h1>
-      <p class="sub">Fill this form to join a Hunar Hub course.</p>
-    </div>
-    <a class="btn btn-light" href="courses.html">View Courses</a>
-  </div>
-
-  <form class="panel form-panel" id="registerForm" novalidate>
-    <label for="fullName">Full Name</label>
-    <input type="text" id="fullName" placeholder="Enter your full name">
-    <p class="error" id="nameError"></p>
-
-    <label for="email">Email</label>
-    <input type="email" id="email" placeholder="Enter your email">
-    <p class="error" id="emailError"></p>
-
-    <label for="phone">Phone Number</label>
-    <input type="tel" id="phone" placeholder="Enter your phone number">
-    <p class="error" id="phoneError"></p>
-
-    <label for="course">Select Course</label>
-    <select id="course">
-      <option value="">-- Choose a course --</option>
-      <option>Web Development</option>
-      <option>Graphic Design</option>
-      <option>Digital Marketing</option>
-      <option>E-Commerce</option>
-      <option>Video Editing</option>
-    </select>
-    <p class="error" id="courseError"></p>
-
-    <label>Gender</label>
-    <div class="radio-row">
-      <label><input type="radio" name="gender" value="Male"> Male</label>
-      <label><input type="radio" name="gender" value="Female"> Female</label>
-    </div>
-
-    <label for="message">Your Message</label>
-    <textarea id="message" rows="4" placeholder="Write your message (optional)"></textarea>
-
-    <button type="submit" class="btn">Register Now</button>
-    <div id="result"></div>
-  </form>
-
-  <footer class="mini-footer">
-    <span>&copy; 2026 Hunar Hub | ICT Project</span>
-    <span><a href="../index.html">Home</a><a href="mentors.html">Mentors</a><a href="admin.html">Admin</a></span>
-  </footer>
+<div class="page-head">
+<div>
+<h1>Student Registration</h1>
+<p>Fill out the form to join a Hunar Hub course. Fields marked with * are required.</p>
+</div>
+<span class="pill">Admissions Open</span>
+</div>
+<section class="register-layout">
+<form id="registerForm" class="panel form-card" novalidate>
+<div class="form-row">
+<div class="field">
+<label for="fullName">Full Name *</label>
+<input type="text" id="fullName" name="fullName" placeholder="e.g. Ayesha Khan" autocomplete="name" aria-describedby="nameError" required>
+<small class="error" id="nameError"></small>
+</div>
+<div class="field">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" aria-describedby="emailError" required>
+<small class="error" id="emailError"></small>
+</div>
+</div>
+<div class="form-row">
+<div class="field">
+<label for="phone">Phone Number *</label>
+<input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" autocomplete="tel" inputmode="tel" aria-describedby="phoneHint phoneError" required>
+<small id="phoneHint">Use 10–15 digits. You may include +, spaces or dashes.</small>
+<small class="error" id="phoneError"></small>
+</div>
+<div class="field">
+<label for="course">Select Course *</label>
+<select id="course" name="course" aria-describedby="courseError" required>
+<option value="">Choose a course</option>
+<option>Web Development</option>
+<option>Graphic Design</option>
+<option>Digital Marketing</option>
+<option>E-Commerce</option>
+<option>Video Editing</option>
+</select>
+<small class="error" id="courseError"></small>
+</div>
+</div>
+<div class="form-row">
+<div class="field">
+<label for="gender">Gender</label>
+<select id="gender" name="gender">
+<option value="">Select gender</option>
+<option>Female</option>
+<option>Male</option>
+<option>Prefer not to say</option>
+</select>
+</div>
+<div class="field">
+<label for="city">City</label>
+<input type="text" id="city" name="city" placeholder="e.g. Lahore" autocomplete="address-level2">
+</div>
+</div>
+<div class="field">
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" placeholder="Tell us about your goals or previous experience (optional)"></textarea>
+</div>
+<button type="submit" class="btn full-btn">Register Now</button>
+<p id="successMessage" class="success" role="status" aria-live="polite"></p>
+</form>
+<aside class="panel help-panel">
+<h2>Why join Hunar Hub?</h2>
+<div class="help-list">
+<div><span>01</span><p><strong>Practical skills</strong><br>Learn by building real projects.</p></div>
+<div><span>02</span><p><strong>Mentor support</strong><br>Get guidance from experienced mentors.</p></div>
+<div><span>03</span><p><strong>Career confidence</strong><br>Prepare for freelancing and job opportunities.</p></div>
+</div>
+<a class="btn light full-btn" href="courses.html">View Courses &amp; Workshops</a>
+</aside>
+</section>
 </main>
-
 <script src="../js/register.js"></script>
 </body>
 </html>

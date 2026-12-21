@@ -226,3 +226,25 @@ tbody tr:hover { background: #f8fafc; }
 .redirect-box { max-width: 520px; margin: 80px auto; padding: 36px; text-align: center; }
 .redirect-box h1 { font-size: 26px; margin: 0 0 8px; }
 .redirect-box p { color: #64748b; margin: 0 0 20px; }
+
+
+/* ---- Courses tables & registration form ---- */
+.table-wrap caption{text-align:left;font-weight:600;color:#334155;padding:10px 12px;}
+.pill{display:inline-block;background:#e8f7ee;color:#16794c;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;}
+.register-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:22px;align-items:start;}
+.form-card{display:flex;flex-direction:column;gap:16px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.field{display:flex;flex-direction:column;gap:6px;}
+.field label{font-weight:600;font-size:14px;}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff;}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #2563eb;outline-offset:1px;border-color:#2563eb;}
+.field [aria-invalid="true"]{border-color:#dc2626;}
+.field small{color:#64748b;}
+.field .error{color:#dc2626;min-height:1em;}
+.success{color:#16794c;font-weight:600;}
+.full-btn{width:100%;text-align:center;justify-content:center;}
+.help-list{display:flex;flex-direction:column;gap:16px;margin:18px 0;}
+.help-list>div{display:flex;gap:14px;}
+.help-list span{font-weight:800;color:#2563eb;}
+.help-list p{margin:0;}
+@media(max-width:900px){.register-layout,.form-row{grid-template-columns:1fr;}}
